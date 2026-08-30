@@ -1,5 +1,33 @@
 [
   {
+    "id": "clean_1788069165",
+    "timestamp": "2026-08-30T12:52:45.100487",
+    "formatted_date": "30 Agustus 2026",
+    "formatted_time": "12:52:45",
+    "total_freed_bytes": 1413633976,
+    "total_freed_formatted": "1.32 GB",
+    "deleted_files": 5000,
+    "deleted_folders": 100,
+    "skipped_locked_files": 0,
+    "used_recycle_bin": false,
+    "items": [
+      {
+        "name": "GitHubDesktop",
+        "path": "C:\\Users\\Hype 5 AMD\\AppData\\Local\\GitHubDesktop",
+        "size_freed": "814.64 MB",
+        "status": "success",
+        "deleted_files": 2500
+      },
+      {
+        "name": "Discord",
+        "path": "C:\\Users\\Hype 5 AMD\\AppData\\Local\\Discord",
+        "size_freed": "533.51 MB",
+        "status": "success",
+        "deleted_files": 2500
+      }
+    ]
+  },
+  {
     "id": "clean_1788068722",
     "timestamp": "2026-08-30T12:45:22.705747",
     "formatted_date": "30 Agustus 2026",
