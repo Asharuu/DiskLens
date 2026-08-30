@@ -1,5 +1,75 @@
 [
   {
+    "id": "clean_1788068442",
+    "timestamp": "2026-08-30T12:40:42.722786",
+    "formatted_date": "30 Agustus 2026",
+    "formatted_time": "12:40:42",
+    "total_freed_bytes": 1610696582,
+    "total_freed_formatted": "1.50 GB",
+    "deleted_files": 4034,
+    "deleted_folders": 1111,
+    "skipped_locked_files": 0,
+    "used_recycle_bin": false,
+    "items": [
+      {
+        "name": "9.1.0.3879",
+        "path": "C:\\Users\\Hype 5 AMD\\AppData\\Local\\CapCut\\Apps\\9.1.0.3879",
+        "size_freed": "1.50 GB",
+        "status": "success",
+        "deleted_files": 4034
+      }
+    ]
+  },
+  {
+    "id": "clean_1788066870",
+    "timestamp": "2026-08-30T12:14:30.345764",
+    "formatted_date": "30 Agustus 2026",
+    "formatted_time": "12:14:30",
+    "total_freed_bytes": 3171973207,
+    "total_freed_formatted": "2.95 GB",
+    "deleted_files": 8,
+    "deleted_folders": 261,
+    "skipped_locked_files": 43,
+    "used_recycle_bin": false,
+    "items": [
+      {
+        "name": "Temp",
+        "path": "C:\\Users\\HYPE5A~1\\AppData\\Local\\Temp",
+        "size_freed": "5.49 MB",
+        "status": "success",
+        "deleted_files": 6
+      },
+      {
+        "name": "Temp",
+        "path": "C:\\Windows\\Temp",
+        "size_freed": "181.15 KB",
+        "status": "success",
+        "deleted_files": 2
+      },
+      {
+        "name": "Cache",
+        "path": "C:\\Users\\Hype 5 AMD\\AppData\\Local\\CapCut\\User Data\\Cache",
+        "size_freed": "1.47 GB",
+        "status": "success",
+        "deleted_files": 0
+      },
+      {
+        "name": "Storage",
+        "path": "C:\\Users\\Hype 5 AMD\\AppData\\Local\\Spotify\\Storage",
+        "size_freed": "0 B",
+        "status": "skipped",
+        "deleted_files": 0
+      },
+      {
+        "name": "Data",
+        "path": "C:\\Users\\Hype 5 AMD\\AppData\\Local\\Spotify\\Data",
+        "size_freed": "1.48 GB",
+        "status": "success",
+        "deleted_files": 0
+      }
+    ]
+  },
+  {
     "id": "clean_1788066174",
     "timestamp": "2026-08-30T12:02:54.543924",
     "formatted_date": "30 Agustus 2026",
