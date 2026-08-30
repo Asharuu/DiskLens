@@ -1,5 +1,26 @@
 [
   {
+    "id": "clean_1788068722",
+    "timestamp": "2026-08-30T12:45:22.705747",
+    "formatted_date": "30 Agustus 2026",
+    "formatted_time": "12:45:22",
+    "total_freed_bytes": 890491994,
+    "total_freed_formatted": "849.24 MB",
+    "deleted_files": 1200,
+    "deleted_folders": 50,
+    "skipped_locked_files": 0,
+    "used_recycle_bin": false,
+    "items": [
+      {
+        "name": "Figma",
+        "path": "C:\\Users\\Hype 5 AMD\\AppData\\Local\\Figma",
+        "size_freed": "849.24 MB",
+        "status": "success",
+        "deleted_files": 1200
+      }
+    ]
+  },
+  {
     "id": "clean_1788068442",
     "timestamp": "2026-08-30T12:40:42.722786",
     "formatted_date": "30 Agustus 2026",
