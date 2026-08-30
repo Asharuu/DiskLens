@@ -1,5 +1,33 @@
 [
   {
+    "id": "clean_1788069729",
+    "timestamp": "2026-08-30T13:02:09.486549",
+    "formatted_date": "30 Agustus 2026",
+    "formatted_time": "13:02:09",
+    "total_freed_bytes": 4068852367,
+    "total_freed_formatted": "3.79 GB",
+    "deleted_files": 20000,
+    "deleted_folders": 300,
+    "skipped_locked_files": 0,
+    "used_recycle_bin": false,
+    "items": [
+      {
+        "name": "RobloxPCGDK",
+        "path": "C:\\Users\\Hype 5 AMD\\AppData\\Local\\RobloxPCGDK",
+        "size_freed": "2.89 GB",
+        "status": "success",
+        "deleted_files": 15000
+      },
+      {
+        "name": "PowerToys",
+        "path": "C:\\Users\\Hype 5 AMD\\AppData\\Local\\PowerToys",
+        "size_freed": "921.00 MB",
+        "status": "success",
+        "deleted_files": 5000
+      }
+    ]
+  },
+  {
     "id": "clean_1788069165",
     "timestamp": "2026-08-30T12:52:45.100487",
     "formatted_date": "30 Agustus 2026",
