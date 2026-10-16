@@ -1,5 +1,54 @@
 [
   {
+    "id": "clean_1792131485",
+    "timestamp": "2026-10-16T13:18:05.201751",
+    "formatted_date": "16 Oktober 2026",
+    "formatted_time": "13:18:05",
+    "total_freed_bytes": 15943742819,
+    "total_freed_formatted": "14.85 GB",
+    "deleted_files": 2500,
+    "deleted_folders": 125,
+    "skipped_locked_files": 0,
+    "used_recycle_bin": false,
+    "items": [
+      {
+        "name": "DeliveryOptimization",
+        "path": "D:\\DeliveryOptimization",
+        "size_freed": "9.80 GB",
+        "status": "success",
+        "deleted_files": 100
+      },
+      {
+        "name": "Google Chrome Web & Media Cache (All Profiles)",
+        "path": "Google Chrome Web & Media Cache (All Profiles)",
+        "size_freed": "1.37 GB",
+        "status": "success",
+        "deleted_files": 2850
+      },
+      {
+        "name": "Microsoft Edge Web Cache",
+        "path": "Microsoft Edge Web Cache",
+        "size_freed": "657.21 MB",
+        "status": "success",
+        "deleted_files": 90
+      },
+      {
+        "name": "Data",
+        "path": "C:\\Users\\Hype 5 AMD\\AppData\\Local\\Spotify\\Data",
+        "size_freed": "2.33 GB",
+        "status": "success",
+        "deleted_files": 1200
+      },
+      {
+        "name": "Temporary Files (%TEMP% & Windows Temp)",
+        "path": "Temporary Files (%TEMP% & Windows Temp)",
+        "size_freed": "729.34 MB",
+        "status": "success",
+        "deleted_files": 800
+      }
+    ]
+  },
+  {
     "id": "clean_1788069729",
     "timestamp": "2026-08-30T13:02:09.486549",
     "formatted_date": "30 Agustus 2026",
