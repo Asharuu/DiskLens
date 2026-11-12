@@ -1,5 +1,82 @@
 [
   {
+    "id": "clean_1794442177",
+    "timestamp": "2026-11-12T07:09:37.699406",
+    "formatted_date": "12 November 2026",
+    "formatted_time": "07:09:37",
+    "total_freed_bytes": 7918040109,
+    "total_freed_formatted": "7.37 GB",
+    "deleted_files": 4000,
+    "deleted_folders": 150,
+    "skipped_locked_files": 0,
+    "used_recycle_bin": false,
+    "items": [
+      {
+        "name": "Temporary Files (%TEMP% & Windows Temp)",
+        "path": "Temporary Files (%TEMP% & Windows Temp)",
+        "size_freed": "2.48 GB",
+        "status": "success",
+        "deleted_files": 1200
+      },
+      {
+        "name": "Hype 5 AMD",
+        "path": "C:\\Users\\Hype 5 AMD\\AppData\\Roaming\\IDM\\DwnlData\\Hype 5 AMD",
+        "size_freed": "1.79 GB",
+        "status": "success",
+        "deleted_files": 350
+      },
+      {
+        "name": "@mendeley-internaldesktop-reference-manager-updater",
+        "path": "C:\\Users\\Hype 5 AMD\\AppData\\Local\\@mendeley-internaldesktop-reference-manager-updater",
+        "size_freed": "407.19 MB",
+        "status": "success",
+        "deleted_files": 10
+      },
+      {
+        "name": "Data",
+        "path": "C:\\Users\\Hype 5 AMD\\AppData\\Local\\Spotify\\Data",
+        "size_freed": "1.89 GB",
+        "status": "success",
+        "deleted_files": 1500
+      },
+      {
+        "name": "Browser Web Cache (Chrome & Edge)",
+        "path": "Browser Web Cache (Chrome & Edge)",
+        "size_freed": "843.00 MB",
+        "status": "success",
+        "deleted_files": 800
+      }
+    ]
+  },
+  {
+    "id": "clean_1792137770",
+    "timestamp": "2026-10-16T15:02:50.365299",
+    "formatted_date": "16 Oktober 2026",
+    "formatted_time": "15:02:50",
+    "total_freed_bytes": 1410888616,
+    "total_freed_formatted": "1.31 GB",
+    "deleted_files": 2000,
+    "deleted_folders": 50,
+    "skipped_locked_files": 0,
+    "used_recycle_bin": false,
+    "items": [
+      {
+        "name": "local-updater",
+        "path": "C:\\Users\\Hype 5 AMD\\AppData\\Local\\local-updater",
+        "size_freed": "759.70 MB",
+        "status": "success",
+        "deleted_files": 100
+      },
+      {
+        "name": "lm-studio-updater",
+        "path": "C:\\Users\\Hype 5 AMD\\AppData\\Local\\lm-studio-updater",
+        "size_freed": "585.83 MB",
+        "status": "success",
+        "deleted_files": 100
+      }
+    ]
+  },
+  {
     "id": "clean_1792131485",
     "timestamp": "2026-10-16T13:18:05.201751",
     "formatted_date": "16 Oktober 2026",
