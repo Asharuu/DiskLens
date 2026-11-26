@@ -1,5 +1,54 @@
 [
   {
+    "id": "clean_1795667550",
+    "timestamp": "2026-11-26T11:32:30.227538",
+    "formatted_date": "26 November 2026",
+    "formatted_time": "11:32:30",
+    "total_freed_bytes": 10699207538,
+    "total_freed_formatted": "9.96 GB",
+    "deleted_files": 5000,
+    "deleted_folders": 275,
+    "skipped_locked_files": 0,
+    "used_recycle_bin": false,
+    "items": [
+      {
+        "name": "Roblox",
+        "path": "C:\\Users\\Hype 5 AMD\\AppData\\Local\\Roblox",
+        "size_freed": "2.64 GB",
+        "status": "success",
+        "deleted_files": 3000
+      },
+      {
+        "name": "DeliveryOptimization",
+        "path": "D:\\DeliveryOptimization",
+        "size_freed": "4.97 GB",
+        "status": "success",
+        "deleted_files": 150
+      },
+      {
+        "name": "Browser Web Cache (Chrome & Edge)",
+        "path": "Browser Web Cache (Chrome & Edge)",
+        "size_freed": "901.51 MB",
+        "status": "success",
+        "deleted_files": 900
+      },
+      {
+        "name": "Data",
+        "path": "C:\\Users\\Hype 5 AMD\\AppData\\Local\\Spotify\\Data",
+        "size_freed": "1.11 GB",
+        "status": "success",
+        "deleted_files": 1200
+      },
+      {
+        "name": "Temporary Files (%TEMP% & Windows Temp)",
+        "path": "Temporary Files (%TEMP% & Windows Temp)",
+        "size_freed": "370.62 MB",
+        "status": "success",
+        "deleted_files": 500
+      }
+    ]
+  },
+  {
     "id": "clean_1794442177",
     "timestamp": "2026-11-12T07:09:37.699406",
     "formatted_date": "12 November 2026",
